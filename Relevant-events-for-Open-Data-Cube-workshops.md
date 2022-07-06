@@ -4,7 +4,7 @@ This table serves to record possible events where Open Data Cube workshops could
 |-----------------------------------|--------------------------------|---------------------------------|------------------------|--------------------------------|-------------------------------|
 | Advancing Earth Observation Forum | https://www.earthobsforum.org/ | Australia                       | 25/08/2021             | 22/08/2022                     | Yes - but deadline has passed |
 | Locate                            | https://locateconference.com/  | Australia                       | 23/05/2022             | ??/05/2023                     | Likely                        |
-|                                   |                                |                                 |                        |                                |                               |
+| IGARSS 2023                                  |                                |                                 |                        |                                |                               |
 |                                   |                                |                                 |                        |                                |                               |
 |                                   |                                |                                 |                        |                                |                               |
 |                                   |                                |                                 |                        |                                |                               |
